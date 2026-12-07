@@ -1,16 +1,17 @@
-## Hi there 👋
+### 陈浩楠 · 运维方向
 
-<!--
-**chn-527/chn-527** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+泰山学院 · 计算机科学与技术 · 2027 届
 
-Here are some ideas to get you started:
+关注 Linux 系统管理、MySQL 运维、Shell 脚本与自动化部署。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**技术博客**：[chenops.cn](https://chenops.cn)
+
+记录每次实验、每个报错、每次排查的过程，写清楚当时怎么想的、试了什么、最后怎么解决的。
+
+- **Linux**：CentOS 7、服务部署、日志排查
+- **Shell**：脚本编写、管道与文件描述符、定时监测服务状态
+- **数据库**：MySQL 基础运维、SQL 编写
+- **虚拟化与自动化**：VMware 多机网络与快照、Ansible 批量管理
+- **其他**：Python 数据分析、GitHub Actions 自动部署
+
+目前在做：把自己的技术博客从零搭起来，站点、域名、自动部署全部自己配通。
